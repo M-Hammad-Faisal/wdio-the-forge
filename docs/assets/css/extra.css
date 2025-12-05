@@ -1,0 +1,43 @@
+/* --- Stronger Fix for Centering Search --- */
+
+/* Target the header container to enable flexbox manipulation */
+.md-header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hide the default search icon/button in the left/right headers */
+@media screen and (min-width: 76.25em) {
+    .md-header__button.md-icon--search {
+        display: none;
+    }
+}
+
+/* Target the actual search container (.md-search) */
+.md-search {
+    /* Set display to flex for internal alignment */
+    display: flex;
+    /* Allow the search element to grow and take up space */
+    flex-grow: 1;
+    /* The key step: Center the search input element horizontally */
+    justify-content: center;
+    /* Limit max-width to keep it looking professional */
+    max-width: 600px;
+    /* Center the entire search component within the header's available space */
+    margin: 0 auto;
+}
+
+/* Ensure the search input field itself is centered */
+.md-search__input {
+    /* This makes the input field take the full width of the centered container */
+    width: 100% !important;
+    /* Ensure no residual floats/alignments are interfering */
+    text-align: center;
+}
+
+/* Adjust the title/logo container so it doesn't push the search off center */
+.md-header__title {
+    flex-grow: 0;
+    margin-right: 1rem;
+}

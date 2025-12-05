@@ -1,15 +1,40 @@
 site_name: "WebdriverIO: The Forge 🛠️"
+site_author: "Muhammad Hammad Faisal"
+copyright: "Code Mage@2025"
+repo_url: "https://github.com/M-Hammad-Faisal/wdio-the-forge"
+
 theme:
-  name: readthedocs
+  name: material
+  include_sidebar: true
   palette:
-    accent: teal
-    color_mode: auto
-    nav_style: dark
-    primary: deep purple
-    locale: en
+    - scheme: default
+      toggle:
+        icon: material/moon-waning-gibbous
+        name: Switch to dark mode
+      primary: indigo
+      accent: amber
+    - scheme: slate
+      toggle:
+        icon: material/white-balance-sunny
+        name: Switch to light mode
+      primary: indigo
+      accent: amber
 
 nav:
   - Home: index.md
   - 'The Forge (Troubleshooting)':
       - 'Stale Element Reference Error': errors/stale-element.md
       - 'Environment Path Issues': setup/node-java-paths.md
+
+
+validation:
+  links:
+    absolute_links: relative_to_docs
+    anchors: warn
+    unrecognized_links: warn
+
+extra_css:
+  - assets/css/extra.css
+
+watch:
+  - docs/
