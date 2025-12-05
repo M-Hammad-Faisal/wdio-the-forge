@@ -1,11 +1,15 @@
 site_name: "WebdriverIO: The Forge 🛠️"
 theme:
-  name: material
+  name: readthedocs
   palette:
-    primary: deep purple
     accent: teal
+    color_mode: auto
+    nav_style: dark
+    primary: deep purple
+    locale: en
 
 nav:
   - Home: index.md
   - 'The Forge (Troubleshooting)':
       - 'Stale Element Reference Error': errors/stale-element.md
+      - 'Environment Path Issues': setup/node-java-paths.md
