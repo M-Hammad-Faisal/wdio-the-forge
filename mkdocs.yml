@@ -1,0 +1,11 @@
+site_name: "WebdriverIO: The Forge 🛠️"
+theme:
+  name: material
+  palette:
+    primary: deep purple
+    accent: teal
+
+nav:
+  - Home: index.md
+  - 'The Forge (Troubleshooting)':
+      - 'Stale Element Reference Error': errors/stale-element.md
