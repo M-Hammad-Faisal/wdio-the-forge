@@ -21,7 +21,7 @@ await element.click(); // Element is still stale or too fast/slow
 ```
 
 To truly solve this, you must explicitly tell WebdriverIO to keep trying the action until it succeeds without throwing
-the Stale Error. We use the powerful browser.waitUntil() method for this:
+the Stale Error. We use the powerful `browser.waitUntil()` method for this:
 
 ```JavaScript
 /**
@@ -59,13 +59,13 @@ const loginButton = await $('#login-btn');
 await resilientClick(loginButton);
 ```
 
-❌ The Insufficient Wait Standard waitForDisplayed() or waitForClickable() sometimes fail because they only check once
+❌ The Insufficient Wait Standard `waitForDisplayed()` or `waitForClickable()` sometimes fail because they only check once
 the element is displayed, but not if the element becomes stale right after the check but before the click.
 
 ## 3. The Forged Solution: The Resilient waitUntil Pattern
 
 To truly solve this, you must explicitly tell WebdriverIO to keep trying the action until it succeeds without throwing
-the Stale Error. We use the powerful browser.waitUntil() method for this:
+the `Stale Error`. We use the powerful `browser.waitUntil()` method for this:
 
 ```javascript
 /**
